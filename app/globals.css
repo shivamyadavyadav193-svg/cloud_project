@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#080d18;color:#e8eef9;font-family:'DM Sans',sans-serif}
+h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif}.shell{max-width:1440px;margin:auto;padding:28px}
+.panel{background:linear-gradient(145deg,#111c2e,#0d1626);border:1px solid #23334c;border-radius:18px;padding:20px;box-shadow:0 12px 35px #0002}
+.muted{color:#8fa2bd}.eyebrow{color:#70d6c0;text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:700}
+.btn{background:#6ce0c3;color:#06221e;border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer}.btn:disabled{opacity:.5;cursor:not-allowed}
+.input{width:100%;background:#091322;border:1px solid #2b3d58;color:#e8eef9;border-radius:9px;padding:10px 12px;outline:none}.input:focus{border-color:#6ce0c3}
+label{display:block;color:#aab9ce;font-size:12px;margin-bottom:6px}.stat{font:700 26px 'Space Grotesk';letter-spacing:-1px}.navlink{color:#9fb1ca;text-decoration:none;padding:8px 10px;border-radius:8px}.navlink:hover{background:#1a2940;color:#fff}
+.table{width:100%;border-collapse:collapse;font-size:13px}.table td,.table th{padding:12px 10px;border-bottom:1px solid #25344b;text-align:left}.table th{color:#8fa2bd;font-weight:500}
